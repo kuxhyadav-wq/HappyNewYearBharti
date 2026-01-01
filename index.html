@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy New Year Bharti ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="firework-container"></div>
+
+<div class="card" id="card1">
+  <h1>🎉 Happy New Year 🎉</h1>
+  <h2>Bharti Meena 💖</h2>
+  <h3 id="countdown">⏳ Loading...</h3>
+  <button onclick="nextCard()">Start 💫</button>
+</div>
+
+<div class="card hidden" id="card2">
+  <h1>✨ Welcome 2026 ✨</h1>
+  <p class="typing">More love 💕 More smiles 😊 More memories 📸</p>
+  <button onclick="nextCard()">Next 💝</button>
+</div>
+
+<div class="card hidden" id="card3">
+  <h1>🎯 Our Goals</h1>
+  <ul>
+    <li>💑 Always together</li>
+    <li>🌍 Travel together</li>
+    <li>😂 Laugh forever</li>
+    <li>❤️ Love endlessly</li>
+  </ul>
+  <button onclick="nextCard()">Next 😘</button>
+</div>
+
+<div class="card hidden" id="card4">
+  <h1>💖 My Favourite Person</h1>
+  <img src="bharti.jpg" class="photo">
+  <p class="typing">
+    Har muskurahat me tum ho 😊  
+    Har khushi ki wajah tum ho 💕
+  </p>
+  <button onclick="nextCard()">Next 😍</button>
+</div>
+
+<div class="card hidden" id="card5">
+  <h1>🎁 A Small Surprise</h1>
+  <div class="gift" onclick="openGift()">🎁</div>
+  <p id="giftText" class="hidden typing">
+    Ye gift meri feelings hain Bharti 💖  
+    Jo kabhi khatam nahi hongi ♾️🥹
+  </p>
+  <button onclick="nextCard()">Next 💕</button>
+</div>
+
+<div class="card hidden" id="card6">
+  <h1>💍 One Question</h1>
+  <p class="typing">
+    Bharti Meena 💖🥺<br><br>
+    Kya tum meri zindagi ka  
+    hamesha ka hissa banogi? 💕
+  </p>
+  <button id="yesBtn" onclick="yesClicked()">YES 😍</button>
+  <button id="noBtn" onclick="noClicked()">NO 🙈</button>
+  <h2 id="yesMsg" class="hidden typing">I KNEW IT 💖💍</h2>
+</div>
+
+<div class="card hidden" id="card7">
+  <h1>💌 My Heartfelt Letter 💖</h1>
+  <p class="typing" id="romanticLetter">
+    Meri pyari Bharti 💕,<br>
+    Har pal tumhare saath mere liye ek sapna hai.<br>
+    Tum meri duniya ho, meri khushi, meri har muskaan.<br>
+    Main hamesha tumhare saath rahunga aur tumhe hamesha pyaar karunga. 💖🥰
+  </p>
+  <button onclick="nextCard()">💞 Finish 💞</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

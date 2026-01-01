@@ -1,0 +1,125 @@
+body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+  background:radial-gradient(circle at top,#1b2735,#090a0f);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  color:#fff;
+  overflow:hidden;
+}
+
+.card{
+  background:rgba(255,255,255,.12);
+  backdrop-filter:blur(10px);
+  width:90%;
+  max-width:360px;
+  padding:25px;
+  border-radius:25px;
+  text-align:center;
+  box-shadow:0 12px 30px rgba(0,0,0,.4);
+  animation:fade .6s;
+}
+
+.hidden{display:none;}
+button{
+  margin-top:15px;
+  padding:12px 25px;
+  background:#ff4d6d;
+  border:none;
+  border-radius:30px;
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{background:#ff1a4d;}
+
+ul{text-align:left;}
+.photo{
+  width:200px;
+  border-radius:20px;
+  margin:15px 0;
+  animation:zoom 1.2s ease;
+}
+.gift{
+  font-size:80px;
+  cursor:pointer;
+  animation:shake 1.2s infinite;
+}
+.typing{
+  display:inline-block;
+  border-right:2px solid #fff;
+  white-space:nowrap;
+  overflow:hidden;
+}
+
+/* Glow effects */
+.glow {
+  animation: glow 1s ease-in-out infinite alternate;
+  text-shadow: 0 0 5px #fff, 0 0 10px #ff4d6d, 0 0 20px #ff4d6d, 0 0 30px #ffd93d;
+}
+@keyframes glow {
+  from { text-shadow: 0 0 5px #fff, 0 0 10px #ff4d6d, 0 0 20px #ff4d6d, 0 0 30px #ffd93d; }
+  to   { text-shadow: 0 0 10px #fff, 0 0 20px #ff4d6d, 0 0 30px #ff4d6d, 0 0 40px #ffd93d; }
+}
+
+/* YES button sparkle */
+.yes-glow {
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+  animation: yesPulse 1.2s ease-in-out infinite;
+}
+@keyframes yesPulse {
+  0% { box-shadow: 0 0 5px #fff, 0 0 10px #ff4d6d, 0 0 15px #ffd93d; }
+  50% { box-shadow: 0 0 10px #fff, 0 0 20px #ff4d6d, 0 0 30px #ffd93d; }
+  100% { box-shadow: 0 0 5px #fff, 0 0 10px #ff4d6d, 0 0 15px #ffd93d; }
+}
+
+/* Fireworks */
+.firework-container{
+  position:fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  pointer-events:none;
+}
+.firework{
+  position:absolute;
+  width:6px; height:6px;
+  border-radius:50%;
+  background:red;
+  animation:firework 1s ease-out forwards;
+}
+@keyframes firework{
+  from{transform:translate(0,0);opacity:1;}
+  to{transform:translate(var(--x), var(--y)) scale(0);opacity:0;}
+}
+
+/* Sparkles */
+.sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #fff;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: sparkle 0.6s forwards;
+}
+@keyframes sparkle {
+  from { transform: scale(1) translate(0,0); opacity:0.8; }
+  to   { transform: scale(0) translate(var(--sx), var(--sy)); opacity:0; }
+}
+
+/* Other animations */
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zoom{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes shake{0%{transform:rotate(0)}25%{transform:rotate(6deg)}50%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}100%{transform:rotate(0)}}
+
+/* Romantic letter */
+#romanticLetter{
+  text-align:center;
+  line-height:1.6em;
+  font-size:18px;
+  color:#ffd1dc;
+}
